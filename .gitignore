@@ -1,0 +1,9 @@
+# Local Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Large market data stays local; publish the generated HTML reports instead
+/data/
+*.csv
+*.xlsx
